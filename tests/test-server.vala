@@ -1,6 +1,6 @@
 /*
  * SPDX-License-Identifier: GPL-3.0-or-later
- * SPDX-FileCopyrightText: 2026 Oculus Desktop Project
+ * SPDX-FileCopyrightText: 2026 Orbylis Desktop Project
  */
 
 /*
@@ -8,7 +8,7 @@
  * with throwaway keys; trusted.gpg is the only keyring given.
  */
 
-const string SIGNATURE = "application/vnd.oculus.debuginfo.signature.v1+pgp";
+const string SIGNATURE = "application/vnd.orbylis.debuginfo.signature.v1+pgp";
 
 string fixtures;
 string registry_url;

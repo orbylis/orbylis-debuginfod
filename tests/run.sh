@@ -3,7 +3,7 @@
 set -eu
 here=$(cd "$(dirname "$0")/.." && pwd)
 port=${REGISTRY_PORT:-5097}
-image=localhost/oculus-debuginfod-test
+image=localhost/orbylis-debuginfod-test
 podman build -q -t $image -f "$here/tests/Containerfile" "$here/tests" >/dev/null
 registry=$(podman run -d --rm -p "127.0.0.1:$port:5000" docker.io/library/registry:2)
 trap 'podman stop -t 0 "$registry" >/dev/null' EXIT

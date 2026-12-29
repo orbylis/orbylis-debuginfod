@@ -24,7 +24,7 @@ namespace Debuginfod {
             name = repository.substring (slash + 1);
             session = new Soup.Session ();
             session.timeout = 120;
-            session.user_agent = "oculus-debuginfod";
+            session.user_agent = "orbylis-debuginfod";
         }
 
         // The raw manifest of a tag, or NOT_FOUND

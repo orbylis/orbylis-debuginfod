@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Publish real debug symbols to a registry and read them back through the daemon.
 
-usage: test_end_to_end.py <oculus-debuginfod binary>
+usage: test_end_to_end.py <orbylis-debuginfod binary>
 
 Needs DEBUGINFOD_TEST_REGISTRY, a plain-HTTP registry such as 127.0.0.1:5097 (tests/run.sh starts one), and gcc,
 eu-strip, gpg, skopeo, zstd and rpmbuild. Without the registry the test is skipped.

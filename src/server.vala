@@ -27,7 +27,7 @@ namespace Debuginfod {
         private int pending = 0;
 
         public Server (Config config) throws ThreadError {
-            Object (server_header: "oculus-debuginfod");
+            Object (server_header: "orbylis-debuginfod");
             this.config = config;
             workers = new ThreadPool<Request>.with_owned_data (work, 8, false);
             add_handler ("/buildid", handle);

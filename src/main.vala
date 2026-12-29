@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
-// oculus-debuginfod: serves the debug symbols Oculus publishes to an OCI registry, to debuginfod clients on
+// orbylis-debuginfod: serves the debug symbols Orbylis publishes to an OCI registry, to debuginfod clients on
 // this computer. Started by its socket, and exits again when it has been idle.
 
 namespace Debuginfod {
@@ -26,7 +26,7 @@ namespace Debuginfod {
 
     private static string[] installed_keyrings () {
         string[] found = {};
-        var directory = Path.build_filename (Config_DATADIR, "oculus-debuginfod", "keys");
+        var directory = Path.build_filename (Config_DATADIR, "orbylis-debuginfod", "keys");
         try {
             var dir = Dir.open (directory);
             string? name;
@@ -50,8 +50,8 @@ namespace Debuginfod {
             var config = new Config ();
             config.insecure = insecure;
             config.repositories = repositories ?? new string[] {
-                "ghcr.io/oculus-desktop/debuginfo/rpm",
-                "ghcr.io/oculus-desktop/debuginfo/flatpak"
+                "ghcr.io/orbylis/debuginfo/rpm",
+                "ghcr.io/orbylis/debuginfo/flatpak"
             };
             config.keyrings = keyrings ?? installed_keyrings ();
             if (config.keyrings.length == 0) {
@@ -60,7 +60,7 @@ namespace Debuginfod {
             }
             // systemd sets CACHE_DIRECTORY from CacheDirectory=
             var directory = cache_dir ?? Environment.get_variable ("CACHE_DIRECTORY")
-                ?? Path.build_filename (Environment.get_user_cache_dir (), "oculus-debuginfod");
+                ?? Path.build_filename (Environment.get_user_cache_dir (), "orbylis-debuginfod");
             config.cache = new Cache (directory, CACHE_LIMIT);
 
             var server = new Server (config);

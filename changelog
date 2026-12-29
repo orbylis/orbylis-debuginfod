@@ -1,16 +1,16 @@
-* Sat Dec 26 2026 Oculus Desktop <noreply@oculus-desktop.invalid> - 27.0-5
+* Sat Dec 26 2026 Orbylis Desktop <noreply@orbylis-desktop.invalid> - 27.0-5
 - test: give each server case its own daemon and cache from a GLib fixture
 
-* Sat Dec 26 2026 Oculus Desktop <noreply@oculus-desktop.invalid> - 27.0-4
+* Sat Dec 26 2026 Orbylis Desktop <noreply@orbylis-desktop.invalid> - 27.0-4
 - test: use the GTestUtils assertions instead of plain assert()
 
-* Fri Dec 25 2026 Oculus Desktop <noreply@oculus-desktop.invalid> - 27.0-3
+* Fri Dec 25 2026 Orbylis Desktop <noreply@orbylis-desktop.invalid> - 27.0-3
 - ci: release from a green main
 - test: cover the server against a fake registry; run tests in CI
 
-* Thu Dec 24 2026 Oculus Desktop <noreply@oculus-desktop.invalid> - 27.0-2
+* Thu Dec 24 2026 Orbylis Desktop <noreply@orbylis-desktop.invalid> - 27.0-2
 - Keep the service from logging dconf warnings
 
-* Thu Dec 24 2026 Oculus Desktop <noreply@oculus-desktop.invalid> - 27.0-1
+* Thu Dec 24 2026 Orbylis Desktop <noreply@orbylis-desktop.invalid> - 27.0-1
 - Initial package
 

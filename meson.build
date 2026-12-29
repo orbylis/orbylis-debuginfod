@@ -1,5 +1,5 @@
 project(
-    'oculus-debuginfod',
+    'orbylis-debuginfod',
     'vala', 'c',
     version: '27.0',
     meson_version: '>= 0.61'
@@ -24,7 +24,7 @@ daemon_deps = [
 ]
 
 daemon = executable(
-    'oculus-debuginfod',
+    'orbylis-debuginfod',
     'src/artifact.vala',
     'src/cache.vala',
     'src/main.vala',
@@ -38,9 +38,9 @@ daemon = executable(
 
 # The public halves of the keys that sign the symbols; gpgv wants them binary (keys/README.md)
 install_data(
-    'keys/oculus-packages.gpg',
-    'keys/oculus-apps.gpg',
-    install_dir: datadir / 'oculus-debuginfod' / 'keys'
+    'keys/orbylis-packages.gpg',
+    'keys/orbylis-apps.gpg',
+    install_dir: datadir / 'orbylis-debuginfod' / 'keys'
 )
 
 subdir('data')

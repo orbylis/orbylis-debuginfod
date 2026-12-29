@@ -13,7 +13,7 @@ namespace Debuginfod {
     }
 
     public class Artifact {
-        private const string SIGNATURE = "application/vnd.oculus.debuginfo.signature.v1+pgp";
+        private const string SIGNATURE = "application/vnd.orbylis.debuginfo.signature.v1+pgp";
 
         public string repository;
         public HashTable<string, Layer> layers = new HashTable<string, Layer> (str_hash, str_equal);
@@ -31,7 +31,7 @@ namespace Debuginfod {
             var parser = new Json.Parser ();
             parser.load_from_data ((string) statement.get_data (), (ssize_t) statement.get_size ());
             var root = object_of (parser.get_root ());
-            if (string_of (root, "type") != "oculus-debuginfo" || string_of (root, "build_id") != build_id) {
+            if (string_of (root, "type") != "orbylis-debuginfo" || string_of (root, "build_id") != build_id) {
                 throw new Error.UNTRUSTED ("signed statement is not for %s", build_id);
             }
 

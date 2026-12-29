@@ -25,15 +25,15 @@ import tempfile
 import time
 
 MANIFEST = "application/vnd.oci.image.manifest.v1+json"
-ARTIFACT = "application/vnd.oculus.debuginfo.v1"
+ARTIFACT = "application/vnd.orbylis.debuginfo.v1"
 EMPTY = "application/vnd.oci.empty.v1+json"
 MEDIA = {
-    "debuginfo": "application/vnd.oculus.debuginfo.elf.v1+zstd",
-    "executable": "application/vnd.oculus.debuginfo.executable.v1+zstd",
-    "sources": "application/vnd.oculus.debuginfo.sources.v1.tar+zstd",
-    "signature": "application/vnd.oculus.debuginfo.signature.v1+pgp",
+    "debuginfo": "application/vnd.orbylis.debuginfo.elf.v1+zstd",
+    "executable": "application/vnd.orbylis.debuginfo.executable.v1+zstd",
+    "sources": "application/vnd.orbylis.debuginfo.sources.v1.tar+zstd",
+    "signature": "application/vnd.orbylis.debuginfo.signature.v1+pgp",
 }
-STATEMENT_TYPE = "oculus-debuginfo"
+STATEMENT_TYPE = "orbylis-debuginfo"
 # GHCR's limit for one layer
 MAX_LAYER = 10 * 1000 ** 3
 NT_GNU_BUILD_ID = 3
